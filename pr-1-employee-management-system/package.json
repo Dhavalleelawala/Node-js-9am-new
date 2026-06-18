@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "body-parser": "^2.3.0",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.0"
+  },
+  "name": "pr-1-employee-management-system",
+  "version": "1.0.0",
+  "description": "Employee Management System\r   User's (user model)\r     -> Employee\r     -> Manager\r     -> Admin",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "dev":"node --watch index.js",
+    "start":"node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
